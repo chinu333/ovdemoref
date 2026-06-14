@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "ref": "GOM-CBC-SP01",
+    "version": "2.0.1",
+    "title": "Global Clean Booking Checklist — Spare Parts",
+    "release_date": "2024-04-15",
+    "applies_to": "Spares",
+    "exemptions": ["Non-revenue ($0)", "Intercompany", "E-Commerce", "Post-booking amendments (RMA, address changes)"]
+  },
+  "categories": {
+    "preliminary": {
+      "title": "Preliminary — Must Review Prior to Order Entry",
+      "checks": [
+        {
+          "id": "S-PRE-1",
+          "name": "Legal Entity",
+          "description": "Correct legal entity reflected on PO.",
+          "rule": "PO vendor must reflect correct vendor. A change PO is required prior to order entry for discrepancies (e.g., OM-AMS cannot process if vendor reflects 3D Systems GMBH which is OM-EMEA). N/A if no PO.",
+          "validation_logic": "match_legal_entity",
+          "severity": "critical",
+          "requires_revised_po_if_fail": true
+        },
+        {
+          "id": "S-PRE-2",
+          "name": "Terms & Conditions",
+          "description": "Customer acknowledges 3DS Ts&Cs.",
+          "rule": "Signed quotes or Master Agreements supersede POs and constitute acceptance. Absence of customer Ts&Cs constitutes acceptance by default. If customer Ts&Cs present and not accepted, exception approval required and acceptance language must be reviewed.",
+          "validation_logic": "check_tsc_acceptance",
+          "severity": "high"
+        },
+        {
+          "id": "S-PRE-3",
+          "name": "Payment Terms",
+          "description": "Payment terms match 3DS global standard, customer master, or have exception approval.",
+          "rule": "Global standard is Net 30 or CIA/Credit Card for non-printer orders, 20/70/10 Net 30 for printers. Customer Master takes precedence. PO face terms take precedence over Ts&Cs. Partial payment remaining balance must be Net 30 or is non-standard. Exceptions: CIA, Credit Card.",
+          "validation_logic": "check_payment_terms",
+          "severity": "high",
+          "standard_values": ["Net 30", "CIA", "Credit Card"],
+          "printer_standard": "20/70/10 Net 30"
+        },
+        {
+          "id": "S-PRE-4",
+          "name": "Incoterms",
+          "description": "Incoterms reflect 3DS global standard or have exception approval.",
+          "rule": "Global standard is FCA Origin. PO face incoterms take precedence. Destination incoterms default to DAP. ExWorks is non-standard. Regional Sales VP approval required for non-standard.",
+          "validation_logic": "check_incoterms",
+          "severity": "high",
+          "standard_values": ["FCA"],
+          "exceptions": {
+            "DDP": ["EMEA Resellers", "APAC", "Allevi"],
+            "CIF": ["LATAM"],
+            "DAP": ["Export-Controlled Shipments"]
+          }
+        }
+      ]
+    },
+    "header_main": {
+      "title": "Header Details — Main Tab",
+      "checks": [
+        {
+          "id": "S-HDR-1",
+          "name": "Customer/Order/PO Number",
+          "description": "Customer Number, Order Entry Type, PO Number verified and entered.",
+          "rule": "Customer Number matches billing address. Order Entry Type based on OM Oracle suite and SKU. PO Number from source document or 'CC'/'Credit Card' for card orders.",
+          "validation_logic": "verify_header_fields",
+          "severity": "critical"
+        },
+        {
+          "id": "S-HDR-2",
+          "name": "Currency Match",
+          "description": "Currency in Oracle matches the order's currency.",
+          "rule": "Currency of the source document must match Oracle.",
+          "validation_logic": "match_currency",
+          "severity": "critical"
+        },
+        {
+          "id": "S-HDR-3",
+          "name": "Price List",
+          "description": "Price list corresponds with the order's currency.",
+          "rule": "Based on currency selected (e.g., JPY=CorpJP, USD=CorpUS/CorpAsia). Verify with controllership if uncertain.",
+          "validation_logic": "verify_price_list",
+          "severity": "medium"
+        },
+        {
+          "id": "S-HDR-4",
+          "name": "Address Verification",
+          "description": "Addresses confirmed and entered correctly in Header and Line Level.",
+          "fields": ["shipping_address", "billing_address"],
+          "rule": "Oracle entry must match all related source documents.",
+          "validation_logic": "verify_addresses",
+          "severity": "critical"
+        },
+        {
+          "id": "S-HDR-5",
+          "name": "End User Address",
+          "description": "End User address entered if provided.",
+          "rule": "If referenced on source document, must be captured in Oracle for compliance screening.",
+          "validation_logic": "verify_end_user",
+          "severity": "medium"
+        },
+        {
+          "id": "S-HDR-6",
+          "name": "Additional Header Details",
+          "description": "Invoice Dispatch Method, Details, Collect Account, Invoicing Instructions accurate.",
+          "rule": "Invoice dispatch preferences entered. Collect account number for shipping charges. Invoicing instructions classify discount type.",
+          "validation_logic": "verify_additional_header",
+          "severity": "medium"
+        }
+      ]
+    },
+    "header_others": {
+      "title": "Header Details — Others Tab",
+      "checks": [
+        {
+          "id": "S-HDR-7",
+          "name": "Prepayment Verification",
+          "description": "For partial payment terms, all prepayments received.",
+          "rule": "For CIA, Credit Card, or partial payment terms (20/70/10), payments required prior to booking.",
+          "validation_logic": "check_prepayment",
+          "severity": "high"
+        },
+        {
+          "id": "S-HDR-8",
+          "name": "Shipping Details",
+          "description": "Shipping details entered correctly in Header and Line Level.",
+          "fields": ["warehouse", "shipping_method", "shipment_priority", "freight_terms"],
+          "rule": "Warehouse based on item/SKU location. Standard priority=Ground/LTL, High=3-Day/2nd-Day/Overnight. Freight terms per agreement.",
+          "validation_logic": "verify_shipping_details",
+          "severity": "medium"
+        },
+        {
+          "id": "S-HDR-9",
+          "name": "Shipping & Packing Instructions",
+          "description": "Instructions include PO Number, ATTN, Phone/Email, Collect Account.",
+          "rule": "Minimum: PO number, shipping contact, special instructions. Packing instructions must match shipping unless blind drop.",
+          "validation_logic": "verify_shipping_instructions",
+          "severity": "low"
+        }
+      ]
+    },
+    "line_details": {
+      "title": "Line Details",
+      "checks": [
+        {
+          "id": "S-LIN-1",
+          "name": "Item/SKU, Quantity, Line Type",
+          "description": "Ordered Item/SKU, Quantity, and Line Type verified against source documents.",
+          "rule": "Oracle must match source docs. Exceptions require revised PO if price changes or clarification email. Negative quantity for returns generates 'RMA Standard Line'. May manually select 'Bill Only' if needed.",
+          "validation_logic": "verify_line_items",
+          "severity": "critical"
+        },
+        {
+          "id": "S-LIN-2",
+          "name": "Unit Selling Price",
+          "description": "Unit selling prices are correct.",
+          "rule": "Price per item/SKU that customer agrees to pay. Must always be positive. All discounts approved through Sales. Change PO required for price discrepancies.",
+          "validation_logic": "verify_unit_price",
+          "severity": "critical",
+          "requires_revised_po_if_fail": true
+        },
+        {
+          "id": "S-LIN-3",
+          "name": "Discount Approval",
+          "description": "Discounts approved: Reseller Agreement, Quote/Email, DAF, FOC.",
+          "rule": "Reseller discount > standard requires Director of Sales approval. Quote must be provided with order. DAF discount distributed throughout order. FOC requires Sales approval for all items.",
+          "validation_logic": "verify_discounts",
+          "severity": "high",
+          "discount_threshold_pct": 25
+        },
+        {
+          "id": "S-LIN-4",
+          "name": "Shipping/Request Dates",
+          "description": "Dates reflect customer's anticipated 'Need By' date.",
+          "rule": "Tangible lines only. Defaults to order entry date, adjustable per customer delivery date.",
+          "validation_logic": "verify_dates",
+          "severity": "low"
+        },
+        {
+          "id": "S-LIN-5",
+          "name": "Fulfillment Sets",
+          "description": "Fulfillment sets added for freight lines.",
+          "rule": "Freight line and highest-dollar shippable line must be in one fulfillment set.",
+          "validation_logic": "verify_fulfillment_sets",
+          "severity": "medium"
+        },
+        {
+          "id": "S-LIN-6",
+          "name": "Subtotal Match",
+          "description": "Subtotal matches across all source documents.",
+          "rule": "Total excluding taxes and shipping charges. Verify with Sales if shipping included in subtotal.",
+          "validation_logic": "verify_subtotal",
+          "severity": "critical"
+        },
+        {
+          "id": "S-LIN-7",
+          "name": "Tax Codes",
+          "description": "Applicable taxes or tax codes applied.",
+          "rule": "Correct tax code per item/SKU. Service lines and tangible lines have different tax codes. Verify with AR.",
+          "validation_logic": "verify_tax_codes",
+          "severity": "medium"
+        }
+      ]
+    },
+    "booking_packet": {
+      "title": "Booking Packet Requirements",
+      "checks": [
+        {
+          "id": "S-BKP-1",
+          "name": "Booking Packet Complete",
+          "description": "All required documents included.",
+          "required_documents": ["Sales Order Acknowledgement (SOA)", "PO", "Quote", "DAF", "Source (Email/Salesforce Opp.)", "Clarification Letter(s)", "Approval(s)", "Payment Receipt(s)"],
+          "rule": "All listed documents must be included in booking packet.",
+          "validation_logic": "verify_booking_packet",
+          "severity": "high"
+        }
+      ]
+    }
+  }
+}

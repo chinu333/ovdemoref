@@ -1,0 +1,889 @@
+================================================================================
+MATERIALS CBC
+================================================================================
+
+--- Page 1 ---
+GLOBAL CLEAN BOOKING CHECKLIST:  
+MATERIALS  REF: GOM-C BC-M 01 
+VERSION: 2.0.2  
+PAGE: 1 
+RELEASE DATE: May 1 , 2025 
+Confidential ΓÇô I nternal Use Only    
+History of Versions: GOM-0 01 Rev.5 
+D
+ATE: ________________  SALES ORDER NUMBER: ______________  
+IMPORTANT  
+ΓÇó This checklist is created for material orders only.
+ΓÇó Exemptions: Non-revenue ($0); Intercompany; Internal ; E-Commerce; Post -booking amendments (e.g. RMA; address changes).
+ΓÇó All controls must be checked. ΓÇ£NoΓÇ¥ requires an explanation. 
+ΓÇó Only check ΓÇ£N/AΓÇ¥ if the entire control is not applicable.
+ΓÇó All source documents must match. Discrepancies require a clarification letter (CL), revision, and/or written approval.
+ΓÇó Non -standard terms  or exceptions require email approval based on the Delegation of Authority (DOA).
+PRELIMINARY ΓÇô MUST REVIEW PRIOR TO ORDER ENTRY  
+CONTROL #  CONTROL  CHECK  EXPLANATION  
+1 The  legal entity on the quote ( if provided)  and PO 
+matches the legal entity in Oracle.  Verified  
+No 
+2 If accepting customers terms and conditions, or 
+modifying 3D S ystems terms and conditions, 
+approval is required based on the DOA . 
+Select N/A if no  deviation from 3D Systems Terms 
+and Conditions . Verified  
+N/A 
+3 Payment terms on the customer PO  match es the 
+Oracle  order. 
+ Note : ΓÇ£NoΓÇ¥ is  acceptable if the terms on the 
+customer PO  are more favorable to 3D Systems  
+and customer has agreed. (e.g., Oracle lists Net 
+30, but the PO specifies Cash in Advance).  Verified  
+No 
+4 Incoterms on the customer PO  match es the 
+Oracle  order. Verified  
+**A revised PO is required for incorrect/updated pricing.  
+
+--- Page 2 ---
+GLOBAL CLEAN BOOKING CHECKLIST:  
+MATERIALS  REF: GOM-C BC-M 01 
+VERSION: 2.0.2  
+PAGE: 2 
+RELEASE DATE: May 1 , 2025 
+Confidential ΓÇô I nternal Use Only    
+History of Versions: GOM-0 01 Rev.5 
+HEADER DETAILS: MAIN TAB  
+CONTROL #  CONTROL  CHECK  EXPLANATION  
+1 The header information in Oracle matches the 
+opportunity (if applicable),  the  approved quote (if 
+applicable) and the PO.      Verified  
+2 The currency in Oracle matches the currency on 
+the PO.        Verified  
+3 Addresses are confirmed and entered correctly in 
+both the Header and at the Line Level. 
+ΓÇó Shipping Address
+ΓÇó Billing Address
+ΓÇó End user Address (if applicable)     Verified  
+4 Additional Header details are accurate?  
+ΓÇó Invoice Dispatch Method
+ΓÇó Invoice Dispatch Details
+ΓÇó Collect Account Number (if applicable)
+ΓÇó PO Receipt
+ΓÇó Invoicing Instructions        Verified  
+HEADER DETAILS: OTHERS TAB  
+CONTROL #  CONTROL  CHECK  EXPLANATION  
+1 For CIA and CC orders, all prepayments have 
+been received and supporting documents are 
+saved in the Booking Packet.        Verified  
+       N/A  
+2 Shipping details are entered correctly.  
+ΓÇó Incoterms (FOB)
+ΓÇó Warehouse 
+ΓÇó Shipping Method 
+ΓÇó Shipment Priority
+ΓÇó Freight Terms      Verified  
+3 Shipping & packing instructions reflect the 
+following:  
+ΓÇó PO Number
+ΓÇó ATTN:  
+ΓÇó Phone Number and/or Email
+ΓÇó Collect Account Number
+ΓÇó Additional Info as needed (e.g., Blind 
+Ship; COC)        Verified  
+**A revised PO is required for incorrect/updated pricing.  
+
+--- Page 3 ---
+GLOBAL CLEAN BOOKING CHECKLIST:  
+MATERIALS  REF: GOM-C BC-M 01 
+VERSION: 2.0.2  
+PAGE: 3 
+RELEASE DATE: May 1 , 2025 
+Confidential ΓÇô I nternal Use Only    
+History of Versions: GOM-0 01 Rev.5 
+LINE DETAILS  
+CONTROL #  CONTROL  CHECK  EXPLANATION  
+1 In Oracle, the part number, description, quantity 
+and price match the PO.           Verified  
+2 Discounts have been reviewed and applied to 
+order? 
+ΓÇó Reseller Agreement
+ΓÇó Quote or Email Approval
+ΓÇó Volume Price Agreement (VPA)
+ΓÇó Free of Charge (FOC)        Verified  
+         N/A  
+3 All relevant taxes or tax codes have been applied 
+to the order.           Verified  
+         N/A  
+4 Shipping or request dates match the customer's 
+anticipated 'Need By' date, or a revised date 
+must be communicated and support 
+documentation saved.           Verified  
+         N/A  
+5  Fulfillment Sets are added for freight lines (if 
+applicable).           Verified  
+6 Ensure Ship Sets are removed as needed. (e.g. 
+back -ordere d item, approval to ship partial, etc.)           Verified  
+         N/A  
+BOOKING PACKET REQUIRMENTS  
+CONTROL #  CONTROL  CHECK  EXPLANATION  
+           1 The following must be included in your booking packet:  
+∩éº Sales Order Acknowledgment (SOA)
+∩éº PO
+∩éº Quote  
+∩éº Source (Email and/or Salesforce Opp.)
+∩éº Clarification Letter(s)
+∩éº Approval(s)
+∩éº Payment Receipt(s)      Yes      N/A  
+**A revised PO is required for incorrect/updated pricing.  
+I certify that all information contained herein, and all required documents and information submitted are accurate and in 
+compliance with the DOA.  
+O
+M Processor:  
+
+--- Page 4 ---
+GLOBAL CLEAN BOOKING CHECKLIST:  
+MATERIALS  REF: GOM-C BC-M 01 
+VERSION: 2.0.2  
+PAGE: 4 
+RELEASE DATE: May 1 , 2025 
+Confidential ΓÇô I nternal Use Only    
+History of Versions: GOM-0 01 Rev.5 
+CATALOG  
+PRELIMINARY ΓÇô MUST REVIEW PRIOR TO ORDER ENTRY  
+CONTROL  EXPLANATION  
+1 Legal Entity  Purchase order must reflect the correct 3D system legal entity (e.g., 3D Systems, 
+Inc., 3D Systems GMBH). Obtain email clarification for any discrepancies.  
+2 3D Standard Terms and Conditions  When accepting a customer's terms and conditions or modifying 3D Systems  
+terms, approval must be obtained in accordance with the Delegation of Authority 
+(DOA).  
+3 Payment Terms  Per the DOA, the standard payment terms for material orders are Net 30 . Any 
+deviations, except for Cash in Advance (CIA) and Credit Card, require non-
+standard approval. 
+T
+he payment terms on the purchase order must match those in Oracle, unless 
+the PO terms are more favorable to 3D Systems  (e.g., Oracle lists Net 30, but 
+the PO specifies Cash in Advance). 
+If there is a discrepancy, obtain a clarification letter from the customer  or 
+consult  with Sales and AR to resolve . 
+4 Incoterms  Global Standard is FCA Origin . If there is a mismatch, obtain  email approval  
+based on the Delegation of Authority (DOA) or with a clarification  email from the 
+customer .  
+EX
+CEPTIONS per the DOA :  
+ΓÇó DDP  may be used for China, Japan, LATAM -based entities, reseller 
+transactions in EMEA, Allevi, and parts shipping under warranty/maintenance
+agreements . 
+ΓÇó DAP must be used for all Export Controlled shipments (requiring an Export
+License) and all orders leaving the EU .
+
+--- Page 5 ---
+GLOBAL CLEAN BOOKING CHECKLIST:  
+MATERIALS  REF: GOM-C BC-M 01 
+VERSION: 2.0.2  
+PAGE: 5 
+RELEASE DATE: May 1 , 2025 
+Confidential ΓÇô I nternal Use Only    
+History of Versions: GOM-0 01 Rev.5 
+HEADER DETAILS: MAIN TAB  
+CONTROL  EXPLANATION  
+1 Customer Number  Associated account number that corresponds with customer's address on their 
+PO.  If unsure, verify with the AR team . 
+Order Entry Type Determined based on the OM Oracle suite  and the ordered item/SKU 
+numbers.  
+PO Number The identifying number from the source document (e.g., "PO Number"  or 
+"Reference Number" ). For credit card orders, use "CC"  or "Credit Card"  
+unless a PO number is provided.  
+Salesperson Sales representative responsible for the order. This may not apply to all 
+regions, verify with your manager if uncertain. 
+2 
+Currency Currency listed on the source document (e.g., "JPY"  for orders in Japanese 
+Yen, "USD"  for orders in US Dollars). Ensure it matches the order details in 
+Oracle.  
+3 
+S hipping Address Address where 3DS must ship the order. Oracle entry must match all related 
+source documents.  
+Billing Address Address for i nvoicing  purposes. Oracle entry must match all related source 
+documents. 
+End User Address Address of the final recipient if  different from the Shipping Address. If referenced 
+on a source document, i t must be captured in Oracle t o remain Audit 
+Compliant . 
+4 Invoice Dispatch Method Customer's preferred method of invoicing (e.g., Email, Mail, Online, etc.).  
+Invoice  Dispatch Details  Details of the customerΓÇÖs preferred invoicing method (e.g., Email, Mail, Online, 
+etc.).  
+Collect Account Number Carrier collect account number provided for shipping charges (e.g.,  FedEx  
+123456789). OM will enter the account number (e.g., 123456789).  
+PO Receipt Date  Must reflect the date the PO was received.  
+Invoicing Instructions  Classification of discount applied, if any. (e.g., ΓÇ£Gold Tier; ΓÇ£BundleΓÇ¥ for DMP printer 
+orders; ΓÇ£VPA; ΓÇ£InternalΓÇ¥). 
+
+--- Page 6 ---
+GLOBAL CLEAN BOOKING CHECKLIST:  
+MATERIALS  REF: GOM-C BC-M 01 
+VERSION: 2.0.2  
+PAGE: 6 
+RELEASE DATE: May 1 , 2025 
+Confidential ΓÇô I nternal Use Only    
+History of Versions: GOM-0 01 Rev.5 
+HEADER DETAILS: OTHERS TAB  
+CONTROL  EXPLANATION  
+1 Prepayment Received  For orders with CIA  or Credit Card , payments must be received prior to 
+booking and saved in the Booking Packet.  
+2 Warehouse  Shipping location of the item/SKU (e.g., "INC" , "EDC" , "SUI" , etc.). Verify 
+with the corresponding buyer if needed. For virtual transactions, select 
+"Virtual -TR"  sub -inventory.  
+Shipping Method  Customer's preferred carrier and shipping speed (e.g., FedEx Air 2nd Day , 
+UPS Ground ). Select "Customer Pickup"  when the customer is arranging 
+their own carrier. Omit this field for third -party warehouses (e.g., IAH , HDN ). 
+Shipment Priority  Standard:  Ground or Freight (LTL) Economy shipping.  
+High Priority:  3-Day, 2nd -Day, Overnight, or same -day shipping requests. 
+Freight Terms  3D Prepaid  ΓÇô For approved shipments only (e.g., Field Service approving free of 
+charge shipment for replacement material). 
+Prepaid Add ΓÇô Shipping charges added to the invoice. 
+Prepaid and Charged (AMS Only) - Excludes Freight (LTL) orders, Customer 
+Pickup, and orders shipping internationally. OM manually enters freight line in Oracle and shipping charges are automatically calculated. Collect  - Consignee (Recipient) is responsible for shipping charges. The recipient 
+provides carrier account number. (e.g., Company X shipping to Company X using a carrier account number; Company X shipping to End User using end user's carrier account number). Third Party - Neither the shipper nor consignee is responsible for shipping 
+charges. The customer provides the third -party billing address and carrier 
+account number (e.g., Company X shipping to End User  using Company X's  
+carrier account, or shipping to another branch of Company X  with the third -
+party billing address and carrier account number). 
+3 Shipping Instructions  Tangible Shipments Only . Shipping specifications are required to ensure 
+the warehouse can accurately ship the order. The following minimum details 
+are required for shippin g orders: PO number , shipping contact  (name and 
+phone number), and special shipping instructions  (e.g., UPS 123456, 
+"Overnight Delivery" , "One lot number" , etc.). This information is not 
+visible to the customer . 
+Packaging Instructions  Tangible Shipments Only . Information included on the customer's packing 
+slip. Unless otherwise requested (e.g., blind drop shipment ), packaging 
+instructions must match the information provided in the shipping 
+instructions . 
+
+--- Page 7 ---
+GLOBAL CLEAN BOOKING CHECKLIST:  
+MATERIALS  REF: GOM-C BC-M 01 
+VERSION: 2.0.2  
+PAGE: 7 
+RELEASE DATE: May 1 , 2025 
+Confidential ΓÇô I nternal Use Only    
+History of Versions: GOM-0 01 Rev.5 
+LINE DETAILS  
+CONTROL  EXPLANATION  
+1 Ordered Item / SKU  Oracle entry must match source documents. Any exceptions require either a 
+revised PO  if the price changes or a clarification email  from the customer or 
+buyer (e.g. new part number provided to replace obsolete part number).  
+Quantity  Oracle entry must match source documents. For returned items, enter a 
+negative ( -) number . 
+Price List  Price list is determined based on the selected currency. For example, JPY 
+currency  applies only to the CorpJP price list , while USD currency  applies 
+to multiple price lists, including CorpUS and CorpAsia . If uncertain, verify 
+with controllership . 
+Line Type  Preloaded based on both order type and positive (+) or negative ( -) quantity. (e.g., A 
+quantity of (-1) will generate the " RMA Standard Line " line type). May be manually 
+adjusted based on transaction type needed (e.g., Select ΓÇ£ JP Bill Only ΓÇ¥ if a 
+shippable item must be invoiced but not shipped).  
+Unit Selling Price  Price per item/SKU that customer agrees to pay. All discounts must be approved 
+through Sales. Change PO (or other source document) required for any price 
+discrepancies. NOTE: Must always be a positive (+) number.  
+2 Reseller Standard Discount Applied  Select ΓÇ£VerifiedΓÇ¥ for reseller/partners. NOTE: If a discou nt is greater than 
+customerΓÇÖs contractual standard discount, documented approval from Director of 
+Sales is required. (e.g. NextDent standard discount is 25%, but order reflects 27% 
+discount).  
+Quote  Copy of quote must be provided with order. Source document must also reflect 
+quote number, or a customer clarification letter must acknowledge use of quote. Payment terms and incoterms on the quote must match customer master. (e.g. Customer master reflects Net 60; therefore, quote must reflect Net 60). Quote 
+revision or clarification letter are required for discrepancies.  
+Email Approval  Discount approved via email by authorized approver, per DOA.  
+Volume Price Agreement (VPA)  Direct customers and resellers may negotiate discounts by agreeing to purchase a 
+certain amount of material per year. Discounted prices (modifiers) must be loaded in Oracle. If modifiers are not loaded or if loaded price doesnΓÇÖt match source document, documented approval from Material Sales is required.  
+Free of Charge (FOC) Approved  Documented approval from Sales is required for all free of charge items. 
+3 Tax Code  Select ΓÇ£ N/A ΓÇ¥ if not applicable to your region. Enter correct tax code based on 
+item/SKU. NOTE : Tax codes differ between service lines  and tangible lines . 
+Verify with AR if uncertain.  
+4 Shipping Date  Tangible Lines Only.  Defaults to order entry date. May be manually adjusted 
+based on customer's desired delivery date. The warehouse will ship on a specified 
+ship date. *(Utilization differs based on region).  
+
+--- Page 8 ---
+GLOBAL CLEAN BOOKING CHECKLIST:  
+MATERIALS  REF: GOM-C BC-M 01 
+VERSION: 2.0.2  
+PAGE: 8 
+RELEASE DATE: May 1 , 2025 
+Confidential ΓÇô I nternal Use Only    
+History of Versions: GOM-0 01 Rev.5 
+Request Date  Tangible Lines Only . Defaults to order entry date. May be manually adjusted 
+based on customer's desired delivery date. The w arehouse will determine ship 
+date based on the request date. *(Utilization differs based on region). 
+5 Fulfillment Sets  Ensures  each line within the set invoices together instead of separately. Each set 
+is represented by a number, starting with "1." May be automatically applied 
+depending on order type. Please note the following: 
+Freight Line  - If a freight line is added to the order, both the freight line and the 
+shippable line with the highest dollar amount must be added under one fulfillment set.  
+6 Ship Sets  Order lines that must ship together. All items in a ship set must be available before 
+shipment and will be sent from the same warehouse to the same location in a single shipment.  
+
+================================================================================
+SPARES CBC
+================================================================================
+
+--- Page 1 ---
+ 
+GLOBAL CLEAN BOOKING CHECKLIST:  REF: GOM -CBC-SP01 
+SPARE PARTS  VERSION : 2.0.1 
+ PAGE:  1 
+ RELEASE DATE:  APRIL 15TH, 2024  
+                                      
+Confidential - Internal Use Only  
+History of Versions: GOM -001 Rev. 4 
+DATE: ________________________                                                       SALES ORDER NUMBER: _________________________  
+ 
+ 
+ 
+ 
+ 
+**A revised PO is required for incorrect legal entities or incorrect /updated  pricing.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ IMPORTANT  
+Γû¬ This ch ecklist is created solely for spare part orders.  
+Γû¬ Exemptions: Non -revenue ($0); Intercompany; E -Commerce; Post -booking amendments ( e.g.,  RMA ; address chan ges). 
+Γû¬ All controls must be checked. ΓÇ£NoΓÇ¥ require s an Explanation . 
+Γû¬ Only check ΓÇ£N/AΓÇ¥ if the entire  control is not applicable.  
+Γû¬ All source documents must match. Discrepancies require a clarification letter (CL) , revision, and/ or documented approval.  
+Γû¬ All exceptions and non -standard terms require documented approval based on the Delegation of Authority  (DOA) . 
+PRELIMINARY ΓÇô MUST REVIEW PRIOR TO ORDER ENTRY  
+CONTROL #  CONTROL  CHECK  EXPLANATION  
+1 Is the correct legal entity reflected on PO? If no 
+PO, choose ΓÇ£N/A.ΓÇ¥ **  Yes 
+N/A  
+2 Does customer acknowledge 3DS Ts&Cs?  
+Γû¬ Signed quotes or Master Agreements 
+supersede POs and constitute acceptance of 
+3DS Terms and Conditions . Absence of 
+customersΓÇÖ terms and conditions constitutes 
+acceptance by default.  
+Γû¬ If ΓÇ£NoΓÇ¥, exception approval is required,  and 
+any customer acceptance language must be 
+reviewed and approved.  Yes  
+No  
+3 Do payment terms match either 3DS global 
+standard, customer master, or exception approval 
+for other payment terms?  Yes 
+No  
+4 Do incoterms reflect 3DS global standard or 
+exception approval  for other incoterms ? Yes 
+No 
+N/A  
+
+--- Page 2 ---
+ 
+GLOBAL CLEAN BOOKING CHECKLIST:  REF: GOM -CBC-SP01 
+SPARE PARTS  VERSION : 2.0.1 
+ PAGE:  2 
+ RELEASE DATE:  APRIL 15TH, 2024  
+                                      
+Confidential - Internal Use Only  
+History of Versions: GOM -001 Rev. 4 
+**A revised PO is required for incorrect legal entities or incorrect /updated  pricing.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ HEADER DETAILS: MAIN TAB  
+CONTROL #  CONTROL  CHECK  EXPLANATION  
+1 Are the following verified and entered?  
+Γû¬ Customer Number  
+Γû¬ Order Entry Type  
+Γû¬ PO Number  Yes  
+N/A  
+2 Does currency in Oracle match the orderΓÇÖs 
+currency?  Yes 
+N/A  
+3 Does the price list correspond with the orderΓÇÖs 
+currency?  Yes 
+N/A  
+4 Are addresses  confirmed and  entered correctly  in 
+both the H eader and at Line Level ? 
+Γû¬ Shipping Address  
+Γû¬ Billing Address  Yes 
+N/A  
+5 Has the End User address, if provided, been 
+entered?  Yes 
+N/A  
+6 Are Additional Header details accurate?  
+Γû¬ Invoice Dispatch Method  
+Γû¬ Invoice Dispatch Details  
+Γû¬ Collect Account  
+Γû¬ Invoicing Instructions  Yes 
+N/A  
+HEADER DETAILS: OTHERS TAB  
+CONTROL #  CONTROL  CHECK  EXPLANATION  
+1 For partial payment terms, have all prepayments 
+been received?  Yes 
+No 
+N/A  
+2 Are the shipping details entered correctly  in both  
+the Header and at Line Le vel? 
+Γû¬ Warehouse  
+Γû¬ Shipping Method  
+Γû¬ Shipping Priority  
+Γû¬ Freight Terms  Yes  
+N/A  
+3 Do shipping & packing instructions reflect the 
+following?  
+Γû¬ PO Number  
+Γû¬ ATTN:  
+Γû¬ Phone Number or Email  
+Γû¬ Collect Account Number  
+Γû¬ Additional Info (e.g., Blind Ship; COC)  Yes 
+No 
+N/A  
+
+--- Page 3 ---
+GLOBAL CLEAN BOOKING CHECKLIST:  REF: GOM -CBC-SP01 
+SPARE PARTS  VERSION : 2.0.1 
+PAGE:  3 
+RELEASE DATE:  APRIL 15TH, 2024  
+Confidential - Internal Use Only  
+History of Versions: GOM -001 Rev. 4 
+**A revised PO is required for incorrect legal entities or incorrect /updated  pricing.  
+I certify that all information contained herein, and all required documents and information submitted are accurate and in com pliance with the DOA . 
+OM Processor:  ______________________________________ ____  LINE DETAILS  
+CONTROL #  CONTROL  CHECK  EXPLANATION  
+1 Have the following been verified against all source 
+documents?  
+Γû¬ Ordered Item/SKU
+Γû¬ Quantity
+Γû¬ Line TypeYes 
+N/A 
+2 Are the unit selling  prices correct? ** Yes 
+No 
+3 Have any discounts been approved? ** 
+Γû¬ Reseller Agreement
+Γû¬ Quote or Email Approval
+Γû¬ Discount Authorization (DAF)
+Γû¬ Free of Charge (FOC)Yes 
+N/A 
+4 Do shipping dates or request dates reflect 
+customerΓÇÖs anticipated ΓÇ£Need ByΓÇ¥ date?  Yes 
+N/A 
+5 Are fulfillment sets added for freight lines ? Yes 
+N/A 
+6 Does the subtotal match across all source 
+documents?  Yes 
+No 
+7 Have any applicable taxes or tax codes been 
+applied to the order?  Yes 
+N/A 
+BOOKING PA CKET REQUIREMENTS  
+CONTROL #  CONTROL  CHECK  EXPLANATION  
+1 The following must be included in your booking packet:  
+Γû¬ Sales Order Acknowledgement (SOA)
+Γû¬ PO
+Γû¬ Quote
+Γû¬ DAF
+Γû¬ Source (Email and/or Salesforce Opp.)
+Γû¬ Clarification Letter(s)
+Γû¬ Approval(s)
+Γû¬ Payment Receipt(s)Yes N/A 
+
+--- Page 4 ---
+ 
+GLOBAL CLEAN BOOKING CHECKLIST:  REF: GOM -CBC-SP01 
+SPARE PARTS  VERSION : 2.0.1 
+ PAGE:  4 
+ RELEASE DATE:  APRIL 15TH, 2024  
+                                      
+Confidential - Internal Use Only  
+History of Versions: GOM -001 Rev. 4 
+CATALOG  
+PRELIMINARY ΓÇô MUST REVIEW PRIOR TO ORDER ENTRY  
+  Control  Explanation  
+1 
+Legal Entity  Purchase order must reflect the correct vendor. A change PO is required prior to order 
+entry for discrepancies. (e.g. OM -AMS cannot process PO if vendor information reflects 
+3D Systems GMBH , which would be processed by OM -EMEA) .  
+2 
+3D Standard Terms and Conditions   Check "Yes" if customer is an authorized partner/reseller or direct customer 
+acknowledges 3DS terms and conditions via clarification letter (email) or signed 
+agreements (e.g. Volume Price Agreement; Master Agreement, signed quote).  
+Check "No" if 3DS must accept direct customer's terms and conditions.                                                                                                                                      
+For equipment orders: Quote must go through non -stand ard approval process through 
+Salesforce.                                                                                                                                         
+For material orders: Controllership must review customer's terms and conditions  for 
+any customer acceptance language.   
+3 
+Payment Terms  Global standard is Net 30 or CIA/Credit Card for non -printer orders and 20/70/10 Net 
+30 for printer orders; however, Customer Master takes precedence.  (e.g.  PO reflects 
+Net 60 but Customer Master reflects Net 30. OM must obtain AR approval for Net 60 or 
+customer clarification letter for Net 
+30).                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+Partial Payment Terms : For 20/70/10 and other partial payment terms, the remaining 
+balance must be "Net 30;" otherwise the payment term will be considered non -
+standard and require AR approval. Payment terms on the face of the PO take 
+precedence (e.g. PO reflects Net 30; terms and conditions reflect Net 60. OM will 
+process at Net 30).                                                                                                                                                                                                                                                                                                                                                                                                                          
+EXCEPTIONS : CIA, Credit Card.   
+4 
+Incoterms  Global standard is FCA Origin. Incoterms on the face of the PO take precedence (e.g.  
+PO reflects FCA Origin; terms and conditions reflect DDP. OM will process FCA Origin).                                                                                                                                                                                                        
+Destination Incoterms : Considered non -standard and, unless otherwise specified, will 
+default to "DAP." Documented approval from the Regional Sales Vice President is 
+required for non -standard incoterms. NOTE: ExWorks is consid ered non -standard and 
+must either be approved or revised to FCA Origin.                                                                                                                                                                                           
+EXCEPTIONS : DDP (EMEA Resellers, APAC, Allevi), CIF (LATAM), and DAP (Export -
+Controlled Shipments).   
+HEADER DETAILS: MAIN TAB   
+  Control  Explanation   
+1 
+  Customer Number  Associated account number that corresponds with customer's name on the billing 
+address. Please verify with AR team if you are uncertain.   
+
+--- Page 5 ---
+ 
+GLOBAL CLEAN BOOKING CHECKLIST:  REF: GOM -CBC-SP01 
+SPARE PARTS  VERSION : 2.0.1 
+ PAGE:  5 
+ RELEASE DATE:  APRIL 15TH, 2024  
+                                      
+Confidential - Internal Use Only  
+History of Versions: GOM -001 Rev. 4 
+Order Entry Type  Based on OM Oracle suite and ordered item/SKU numbers.   
+PO Number  A source document's ID number (e.g.  "PO Number;" "Reference Number"). Use "CC" or 
+"Credit Card" for credit card orders unless PO number provided.   
+2 
+Currency  Currency of the source document (e.g.  "JPY" for orders submitted in Japanese Yen; 
+"USD" for orders submitted in US Dollars).   
+3 
+Price List  Based on the currency selected. (e.g. JPY Currency only applies to the CorpJP  price list; 
+USD Currency applies to several price lists, including CorpUS and CorpAsia). Verify with 
+controllership if uncertain.   
+4 
+Shipping Address  Address that 3DS must ship the order to. Oracle entry must match all related source 
+documents.   
+  
+Billing Address  Address for invoice mailing purposes. Oracle entry must match all related source 
+documents.   
+5 
+End User Address  Address of the final recipient if different from the Shipping Address. If referenced on a 
+source document, must be captured in Oracle for compliance screening.   
+6 
+  
+  
+  
+  
+  Invoice Dispatch Method  Customer's preferred method of invoicing (e.g.  Email, Mail, Online, etc.).   
+Invoice Dispatch Details  Customer's preferred invoice recipient (e.g. Email Address; ATTN).   
+Collect Account Number   Carrier collect account number provided for shipping charges (e.g.  FedEx 123456789; 
+OM will enter "123456789").   
+Invoicing Instructions  Classification of discount applied, if any. (e.g. "Gold Tier;" "Bundle" for DMP printer 
+orders; "VPA;" "Internal").   
+HEADER DETAILS: OTHERS TAB   
+  Control  Explanation   
+1 
+Prepayment Received  For o rders with CIA, Credit Card or partial payment terms such as 20/70/10, payments 
+are required prior to booking.   
+2 
+  
+  Warehouse  Based on  shipping location of  item/SKU  (e.g. "INC," "EDC," "SUI," etc.) . Verify with  
+corresponding buyer if needed. Select "Virtual -TR" sub -inventory for virtual 
+transactions.   
+Shipping Method  Customer's preferred carrier and method of shipment (e.g.  FedEx Air 2nd Day; UPS 
+Ground). Select "Customer Pickup" when customers are arranging their own carriers. 
+Omit for third -party warehouses (e.g. IAH, HDN).   
+
+--- Page 6 ---
+ 
+GLOBAL CLEAN BOOKING CHECKLIST:  REF: GOM -CBC-SP01 
+SPARE PARTS  VERSION : 2.0.1 
+ PAGE:  6 
+ RELEASE DATE:  APRIL 15TH, 2024  
+                                      
+Confidential - Internal Use Only  
+History of Versions: GOM -001 Rev. 4 
+Shipment Priority  Standard  - Ground or Freight (LTL) Economy  shipping.                                                                    
+High Priority  - 3-Day, 2nd -Day, Overnight, or same -day shipping requests.   
+ 
+Freight Terms  3D Prepaid  - For approved shipments only  (e.g.  Field Service approving free of charge 
+shipment for replacement 
+material).                                                                                                                                                                                                                                                                                         
+Prepaid Add  - Shipping charges added to  
+invoice.                                                                                                                                                                                                                                                                                                     
+Prepaid and Charged (AMS Only)  - Excludes freight (LTL), Customer Pickup, and orders 
+shipping internationally. OM manually enters freight line in Oracle and shipping 
+charges are automaticall y calculated.                                                                                                
+Collect  - Consignee (Recipient ) is responsible for shipping charges. Recipient provides 
+carrier account number.  (e.g. Company X shipping to Company X using a carrier 
+account number; Company X shipping to End User using end user's carrier account 
+number.)                                                                                                                                        
+Third Party  - Neither shipper nor consignee are responsible for shipping charges. 
+Customer provides third party billing address and carrier account numb er. (e.g. 
+Company X shipping to End User using Company X's carrier account; Company X 
+shipping to another branch of Company X specifying Third Party billing address and 
+providing a carrier account number.)   
+3 
+  
+Shipping Instructions  Shipping specifications required for warehouse to accurately ship order. The following 
+minimum details are required for shipped orders: PO number, shipping contact (name 
+and phone number), special shipping instructions (e.g. UPS 123456; "Overnight 
+Delivery"; "One l ot number, etc."). Not visible to the customer.   
+Packing Instructions  Information included on customer's packing slip. Unless otherwise requested (e.g.  
+blind drop shipment), must match information provided in shipping instructions.   
+LINE DETAILS   
+  Control  Explanation   
+1 
+  
+  
+  
+  Ordered Item / SKU  Oracle entry must match source documents. Exceptions require a  revised PO only if the 
+price changes or a  clarification email from the customer or our buyers (e.g. New part 
+number provided to replace obsolete part number).   
+Quantity  Oracle entry must match source documents. Enter a negative ( -) number for returned 
+items.   
+Line Type  Preloaded based on order type and positive (+) or negative ( -) quantity. (e.g.  Qty -1, 
+"RMA Standard Line" line type is generated). May be manually adjusted based on 
+transaction type needed (e.g. Select ΓÇ£**Bill OnlyΓÇ¥ if shippable line must be invoiced but 
+not shipped).   
+
+--- Page 7 ---
+ 
+GLOBAL CLEAN BOOKING CHECKLIST:  REF: GOM -CBC-SP01 
+SPARE PARTS  VERSION : 2.0.1 
+ PAGE:  7 
+ RELEASE DATE:  APRIL 15TH, 2024  
+                                      
+Confidential - Internal Use Only  
+History of Versions: GOM -001 Rev. 4 
+2 
+Unit Selling Price  Price per item/sku  that customer agrees to pay. All discounts must be approved 
+through Sales. Change PO (or other source document)  required  for any price 
+discrepancies. (NOTE: Must always be a positive (+) number).   
+3 
+Reseller Agreement   Select "Verified" for resellers/partners. NOTE: If discount is greater than customer's 
+contractual standard discount, documented approval from Director of Sales is 
+required.  (e.g. NextDent standard discount is 25%, but order reflects 27% discount).   
+Quote  Copy of quote must be provided with order. Source document must also reflect quote 
+number,  or a customer clarification letter must acknowledge use of quote. Payment 
+terms and incoterms on the quote must match customer master. (e.g. Customer 
+master reflects Net 60; therefore, quote must reflect Net 60). Quote revision or 
+clarification letter are  required for discrepancies.                                                                                                                                                
+Email Approval  Discount approved via email by authorized approver, per DOA.   
+Discount Authorization Form (DAF)  If applicable, discount must be distributed throughout the order. Documented 
+approval from Sales is required for all direct orders. For reseller orders, documented 
+approval from Sales is required if discount exceeds reseller's standard discount (e.g. 
+Standard discount is 25%; order discount is 27%).   
+Free of Charge (FOC)  Documented approval from Sales is required for all free of charge items.   
+4 
+  
+Shipping Date  Tangible Lines Only.  Defaults to order entry date. May be manually adjusted based on 
+customer's desired delivery date. Warehouse will ship on specified ship date.* 
+(*Utilization differs based on region).   
+Request Date  Tangible Lines Only . Defaults to order entry date. May be manually adjusted based on 
+customer's desired delivery date. Warehouse will determine the ship date based on 
+the request date.* (*Utilization differs based on region).   
+5 
+Fulfillment Sets   
+Ensures each line item within the set invoice together instead of separately. Each set is 
+represented by a number, starting with "1." May be automatically applied depending 
+on order type. Please note the following:  
+Freight Line  - If a freight line is added to the order, both the freight line and the 
+shippable line with the highest dollar amount must be added under one fulfillment set.  
+  
+6 
+Subtotal  Total amount of the order excluding taxes and added shipping charges. NOTE : Shipping 
+charges are occasionally included as part of the subtotal. Verify with Sales if unsure.   
+7 
+Tax Codes  Check  "N/A" if not applicable to your region. Enter correct tax code based on item/SKU. 
+NOTE : Tax codes differ between service lines and tangible lines. Verify with AR.   
+ 
+ 
+ 
+ 
+
+================================================================================
+SERVICE-CONTRACTS CBC
+================================================================================
+
+--- Sheet: CHECKLIST ---
+GLOBAL ORDER MANAGEMENT CLEAN BOOKING CHECKLIST |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+The purpose of this checklist is to ensure order accuracy and compliance for revenue recognition. READ INSTRUCTIONS FOR DETAILS. MUST CHECK "N/A" IF NOT APPLICABLE. COMMENTS REQUIRED FOR EXCEPTIONS. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+EXEMPTIONS: ALL NON-REVENUE ($0) ORDERS, INTERCOMPANY, CPQ/CONTRACTS, E-COMMERCE, POST-BOOKING AMENDMENTS (e.g. RMAs; CREDIT/REBILLS). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+**ALL SOURCE DOCUMENTS (PO, QUOTE, SALESFORCE, ETC.) MUST MATCH.** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |                                                              **ALL EXCEPTIONS AND NON-STANDARD TERMS REQUIRE DOCUMENTED APPROVALS BASED ON THE DELEGATION OF AUTHORITY (DOA).** |  |  |  |  |  |  |  | =NOW() |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+TERMS AND CONDITIONS (MUST VERIFY PRIOR TO ORDER ENTRY) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Verified | N/A |  | Control | Comments |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | A. | Legal Entity (Vendor) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | B. | 3D Standard Terms and Conditions Accepted (Ts&Cs) (For Resellers, check "Verified" then "N/A" for Subsections) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |        Non-Standard Payment Terms Approved  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |        Non-Standard Incoterms Approved (Tangible Items Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |        Customer Acceptance Approved (Tangible Items and Destination Incoterms Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+HEADER DETAILS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+1. MAIN TAB |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Verified | N/A |  | Control | Comments |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | A. | Customer Number  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | B. | Order Entry Type |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | C. | PO Number  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | D. | Salesperson (If Applicable) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | E. | Currency  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | F. | Price List |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | G. | Shipping Address  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | H. | Billing Address |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | I. | End User Address (Tangible Items and Resellers Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |        Verify GBU/Market  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+2. ADDITIONAL HEADER TAB |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Verified | N/A |  | Control | Comments |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | A. | Invoice Dispatch Method |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | B. | Invoice Dispatch Details |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | C. | Collect Account Number  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | D. | PO Receipt Date  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | E. | PO Amended Date |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | F. | Invoicing Instructions (Discount Classification e.g. "Gold Tier," "VPA,") |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+3. OTHER TAB |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Verified | N/A |  | Control | Comments |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | A. | Payment Terms |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |        Prepayment Received |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |        Credit Terms Approved (CTA) (Printers Only; Excludes CIA/Credit Card orders)  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | B. | Warehouse |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | C. | Incoterms (Tangible Items Only. Note: If Collect Account Provided, Incoterms Must Be FCA Origin) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | D. | Shipping Method (Tangible Items Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | E. | Shipment Priority (Tangible Items Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | F. | Freight Terms (Tangible Items Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | G. | Shipping Instructions (Tangible Items Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | H. | Packing Instructions (If field is visible. Must match shipping instructions.). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+**IMPORTANT: IF ADDRESS CHANGES ARE MADE, "OTHER TAB" INFORMATION WILL RETURN TO DEFAULT AND INFORMATION MUST BE RE-ENTERED.** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+SO # (REQUIRED) |  | Contract# |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+LINE DETAILS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+4. LINE LEVEL (Must match corresponding Header details; exceptions may apply) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Verified | N/A |  | Control | Comments |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | A. | Ordered Item / SKU |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | B. | Quantity |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |        3D Sprint License Seat Number (Printers Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | C. | Line Type  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | D. | Unit Selling Price (If List, Check "N/A" for All Subcomponents ) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |        Reseller Standard Discount Applied (Reseller Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |        Quote Obtained  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |        Email Discount Approval |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |        Volume Price Agreement (VPA) Discount Applied (For SLA/SLS Materials Only; VPA Must be Active) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |        Discount Authorization Form (DAF) Approved  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |        Free of Charge (FOC) Approval (For FOC lines on a revenue order Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | E. | Shipping Date (Tangible Items Only; Check "N/A" if not applicable to your region) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | F. | Request Date (Tangible Items Only; Check "N/A" if not applicable to your region) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | G. | Tax Code (Check "N/A" if not applicable to your region) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | H. | Fulfillment Sets Added  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+For Service Contract Lines Only (e.g. Warranty; Maintenance) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | I. | Accounting Rule (e.g. Immediate; 3D 12/24/36 Month, etc.) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | J. | Start Date (Service Lines Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | K. | End Date (Service Lines Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | L. | Service Duration (e.g. 1-year warranty will reflect a service duration of "1") |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | M. | Service Period (e.g. 1-year warranty will reflect a service period of "Year") |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+**IMPORTANT: ANY CHANGES MADE TO THE HEADER INFORMATION AFTER LINES ARE ENTERED MUST BE MANUALLY APPLIED TO EACH LINE LEVEL.** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+FINALIZING  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+5. PO TOTAL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Verified | N/A |  | Control | Comments |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | A. | Verify Subtotal for Entered Line Items (Excludes tax/VAT and freight) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+6. ADDITIONAL APPROVALS (Software Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Verified | N/A |  | Control | Comments |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | A. | Waived Lapse Fee Approved |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | B. | Verify Software License Recipient |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+7. ADDITIONAL FORMS  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Verified | N/A |  | Control | Comments |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | A. | Signed License Transfer Form (Software Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | B. | Tax Calculation Form Completed (Brazil Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | C. | Finder's Fee (Commissions) Submitted (Printers Only, If Applicable) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+8. BOOKING PACKET |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Verified | N/A |  | Control | Comments |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | A. | Completed Booking Packet  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+**By signing this checklist, you certify that all information contained herein, and all required documents and information submitted are accurate and in compliance with the Delegation of Authority.** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+OM PROCESSOR |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+
+--- Sheet: INSTRUCTIONS ---
+GLOBAL OM CLEAN BOOKING CHECKLIST INSTRUCTIONS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+TERMS AND CONDITIONS (MUST VERIFY BEFORE PROCEEDING WITH ORDER) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Control | Comments |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+A. | Legal Entity | Purchase order must reflect the correct vendor. A change PO is required prior to order entry for discrepancies. (e.g. OM-AMS cannot process PO if vendor information reflects 3D Systems GMBH, which would be processed by OM-EMEA).  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+B. | 3D Standard Terms and Conditions Accepted  | Select "Verified" if customer is an authorized partner/reseller or direct customer acknowledges 3DS terms and conditions via clarification letter (email) or signed agreements (e.g. Volume Price Agreement; Master Agreement). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | Select "N/A" if 3DS must accept direct customer's terms and conditions. Documented review from Legal and Finance and final approval from the Regional Sales Vice President are required. NOTE: Material orders referencing customer's terms and conditions may be excluded from this process unless payment terms and incoterms are omitted from the face of the PO or if Sales reviews terms and highlights concerns for Legal and Finance. Consult with Legal if you are unsure about whether review and approval are needed. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |        Non-Standard Payment Terms Approved | Global standard is Net 30 or CIA/Credit Card for non-printer orders and 20/70/10 Net 30 for printer orders. NOTE: For 20/70/10 and other partial payment terms, the remaining balance must be "Net 30;" otherwise the payment term will be considered non-standard. Payment terms on the face of the PO take precedence (e.g. PO reflects Net 30; terms and conditions reflect Net 60. OM will process at Net 30). Documented approval from AR is required for non-standard payment terms. EXCEPTIONS: Preapproved payment terms (See Section 3.A), CIA, Credit Card, or any net terms prior to Net 30 (excluding early pay discounts). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |        Non-Standard Incoterms Approved | Global standard is FCA Origin. Incoterms on the face of the PO take precedence (e.g. PO reflects FCA Origin; terms and conditions reflect DDP. OM will process FCA Origin). Unless otherwise specified, OM will assume DAP as destination incoterm. Documented approval from the Regional Sales Vice President is required for non-standard incoterms. NOTE: ExWorks is considered non-standard and must either be approved or revised to FCA Origin. EXCEPTIONS: DDP (EMEA Resellers, APAC, Allevi), CIF (LATAM), and DAP (Export-Controlled Shipments).  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |        Customer Acceptance Approved  | Destination incoterms only. Customer's terms and conditions must be reviewed for acceptance language. Documented review from Controllership and final approval from the Regional Sales Vice President are required for acceptance terms. NOTE: If incoterms are FCA Origin, but customer requires acceptance, escalate order to the Global Sales Director for review. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+HEADER DETAILS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+1. MAIN TAB |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Control | Instructions |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+A. | Customer Number  | Associated account number matches customer's name on the billing address. Please verify with AR team if you are uncertain. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+B. | Order Entry Type | Select from drop-down menu based on OM Oracle suite and item/SKU numbers. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+C. | PO Number | A source document's ID number (e.g. "PO Number;" "Reference Number"). Use "CC" or "Credit Card" for credit card orders unless PO number provided. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+D. | Salesperson  | Select the sales representative responsible for the order. Verify with sales team if needed. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+E. | Currency  | Select the currency of the source document (e.g. "JPY" for orders submitted in Yen). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+F. | Price List | Determined by both the entity and the currency selected. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+G. | Shipping Address  | Address that 3DS must ship the order to. Oracle entry must match all related source documents. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+H. | Billing Address | Address for invoice mailing purposes. Oracle entry must match all related source documents.  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+I. | End User Address | Address of the final recipient if different from the Shipping Address. If referenced on a source document, must be captured in Oracle for compliance screening.  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |       Verify GBU/Market | Select "N/A" if not applicable to your region. If End User is added, ensure GBU/Market in Oracle matches GBU/Market in Salesforce.  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+2. ADDITIONAL HEADER  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Control | Instructions |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+A. | Invoice Dispatch Method | Customer's preferred method of invoicing (e.g. Email, Mail, Online, etc.). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+B. | Invoice Dispatch Details | Customer's preferred invoice recipient (e.g. Email Address; ATTN). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+C. | Collect Account Number  | Carrier collect account number provided for shipping charges (e.g. FedEx 123456789; OM will enter "123456789"). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+D. | PO Receipt Date | Must reflect the date PO was received. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+E. | PO Amended Date  | Must reflect the date PO was amended if different than PO receipt date. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+F | Invoicing Instructions | Classification of discount applied, if any. (e.g. "Gold Tier;" "Bundle" for DMP printer orders; "VPA;" "Internal"). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+3. OTHER TAB |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Control | Instructions |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+A. | Payment Terms | Approved and preloaded in Oracle based on customer account number. Review Terms and Conditions Section B for more information.  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |        Prepayment Received  | Deposit requirement is based on approved payment terms or approved exception by AR.  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |        Credit Terms Approval (CTA)  | Printer Orders Only. OM must complete and submit CTA form in FINCTA. (Note: Must have SO number to submit the request). Final email verification of AR approval must be included in the sales packet prior to booking. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+B. | Warehouse | Based on OM region, unless otherwise specified (e.g. "INC," "EDC," "SUI," etc.). Verify with Warehouse Supervisor if needed. Select "Virtual-TR" sub-inventory for virtual transactions.  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+C. | Incoterms | Tangible Items Only. NOTE: If carrier collect account is provided, order must reflect FCA Origin incoterms. Otherwise, customer will be billed directly for shipping costs and documented approval from Regional Sales Vice President is required for non-standard incoterms. Review Terms and Conditions Section B. for more information.  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+D. | Shipping Method | Customer's preferred carrier and method of shipment (e.g. FedEx Air 2nd Day; UPS Ground). Select "Customer Pickup" when customers are arranging their own carriers. Omit for third-party warehouses (e.g. IAH, HDN). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+E. | Shipment Priority | Standard - Ground or Freight (LTL) Economy shipping.                                                                                                                                                                                                                                                                                                                                                                                                                                          High Priority - 3-Day, 2nd-Day, Overnight, or same-day shipping requests. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+F. | Freight Terms | 3D Prepaid - For approved shipments only (e.g. Field Service approving free of charge shipment for replacement material).                                                                                                                                                                                                                                                                                        Prepaid Add - Shipping charges added to invoice.                                                                                                                                                                                                                                                                                                                                                                                                                                                   Prepaid and Charged (AMS Only) - Excludes freight (LTL), Customer Pickup, and orders shipping internationally. OM manually enters freight line in Oracle and shipping charges are automatically calculated.                                                                                                                                                                                                                                                                                                                                                                                                                                                                       Collect - Consignee (Recipient) is responsible for shipping charges. Recipient provides carrier account number. (e.g. Company X shipping to Company X using a carrier account number; Company X shipping to End User using end user's carrier account number.)                                                                                                                                        Third Party - Neither shipper nor consignee are responsible for shipping charges. Customer provides third party billing address and carrier account number. (e.g. Company X shipping to End User using Company X's carrier account; Company X shipping to another branch of Company X specifying Third Party billing address and providing a carrier account number.) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+G. | Shipping Instructions  | Shipping specifications required for warehouse to accurately ship order. The following minimum details are required for shipped orders: PO number, shipping contact (name and phone number), special shipping instructions (e.g. UPS 123456; "Overnight Delivery"; "One lot number, etc."). Not visible to the customer. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+H. | Packing Instructions | Select "N/A" if field is not visible in your region. Information included on customer's packing slip. Unless otherwise requested (e.g. blind drop shipment), must match information provided in shipping instructions.  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+LINE DETAILS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+4. LINE LEVEL (Must match corresponding Header details; exceptions may apply) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Control | Instructions |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+A. | Ordered Item / SKU | Oracle entry must match source documents. Exceptions require a clarification email from the customer or our buyers (e.g. New part number provided to replace obsolete part number). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+B. | Quantity | Oracle entry must match source documents. Enter a negative (-) number for returned items. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |        3D Sprint License Seat Number (Printers Only) | Ensure the correct number of licenses are reflected on all source documents based on printer. NOTE: Customer must pay for additional seats. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+C. | Line Type | Preloaded based on order type and positive (+) or negative (-) quantity. (e.g. Qty -1, "RMA Standard Line" line type is generated). May be manually adjusted based on transaction type needed (e.g. Select ΓÇ£**Bill OnlyΓÇ¥ if shippable line must be invoiced but not shipped). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+D. | Unit Selling Price  | Price per item/sku that customer agrees to pay. All discounts must be approved through Sales. Change PO (or other source document) required for price discrepancies. (NOTE: Must always be a positive (+) number). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |        Reseller Standard Discount Applied  | Select "Verified" for resellers/partners. NOTE: If discount is greater than customer's contractual standard discount, documented approval from Director of Sales is required. (e.g. NextDent standard discount is 25%, but order reflects 27% discount). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |        Quote Obtained | Copy of quote must be provided with order. Source document must also reflect quote number or a customer clarification letter must acknowledge use of quote. Customer's pre-approved payment terms and incoterms must be reflected on quote. (e.g. Customer is approved for Net 60; therefore, quote must reflect Net 60). Quote revision is required for discrepancies.                                                                                                                                               |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |        Email Discount Approval | Discount approved via email by authorized approver, per DOA. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |        Volume Price Agreement (VPA) Discount Applied | Direct customers and resellers may negotiate discounts by agreeing to purchase a certain amount of material per year. Discounted prices (modifiers) must be loaded in Oracle. If modifiers are not loaded or if loaded price doesn't match source document, documented approval from Material Sales is required.  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |        Discount Authorization Form (DAF) Approved | If applicable, discount must be distributed throughout the order. Documented approval from Sales is required for all direct orders. For reseller orders, documented approval from Sales is required if discount exceeds reseller's standard discount (e.g. Standard discount is 25%; order discount is 27%). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |        Free of Charge (FOC) Approved | Documented approval from Sales is required for all free of charge items. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+E. | Shipping Date | Tangible Lines Only. Defaults to order entry date. May be manually adjusted based on customer's desired delivery date. Warehouse will ship on specified ship date.* (*Utilization differs based on region). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+F. | Request Date  | Tangible Lines Only. Defaults to order entry date. May be manually adjusted based on customer's desired delivery date. Warehouse will determine the ship date based on the request date.* (*Utilization differs based on region). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+G. | Tax Code  | Select "N/A" if not applicable to your region. Enter correct tax code based on item/SKU. NOTE: Tax codes differ between service lines and tangible lines. Verify with  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+H. | Fulfillment Sets Added  | Ensures each line item within the set invoice together instead of separately. Each set is represented by a number, starting with "1." May be automatically applied depending on order type. Please note the following:
+Freight Line - If a freight line is added to the order, both the freight line and the shippable line with the highest dollar amount must be added under one fulfillment set.
+Intelligent Powder Containers (IPCs) - Both the empty IPC line and return line for the empty IPC line must be added under one fulfillment set. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+For Service Contract Lines (e.g. Warranty; Maintenance) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+I. | Accounting Rule  | Revenue recognition schedule which indicates when the revenue (the total price for one line item) can be recognized. (e.g. Immediate; 3D 12-Month; 3D 24-Month, etc.) Preloaded based on item/sku number. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+J. | Start Date  | Must reflect the date of installation as specified in Salesforce. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+K. | End Date  | Must reflect the expiration or termination date as specified in Salesforce. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+L | Service Duration | Ensure the correct number of days, months or years is entered based on the warranty selected (e.g. Service duration for 1-year warranty will be "1"). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+M. | Service Period | Ensure the correct period (days, months or years) is entered based on the warranty selected and corresponding service duration (e.g. Service period for 1-year warranty will be "Year"). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+FINALIZING  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+5. PO TOTAL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Control | Instructions |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+A. | Verify Subtotal for Entered Line Items  | Subtotal in Oracle, excluding tax/vat and freight charges, must match subtotal of all source documents. For split orders (orders processed by multiple departments), ensure line items for your order entry reflect the correct prices. Subtotal of all Oracle entries combined must match subtotal on source documents. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+6. ADDITIONAL APPROVALS (Software Only) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Control | Instructions |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+A. | Waived Lapse Fee Approved | Documented approval must be received prior to booking. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+B. | Verify Software License Recipient | Ensure the correct license recipient's email address is provided. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+7. ADDITIONAL FORMS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Control | Instructions |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+A. | Signed License Transfer Form  | Signed form must be received prior to booking. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+B. | Tax Calculation Form Completed  | Completed form must be received prior to booking. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+C. | Finder's Fee (Commissions) Submitted | If order requires Finder's Fee/commission is to be paid, OM must update Commissions Tracker and submit completed Commissions Worksheet to Controllership. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+8. BOOKING PACKET |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Control | Comments |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+A. | Completed Booking Packet  | Booking packet requires the following documents: Sales Order Acknowledgement (SOA); source document (PO, email, quote, printable version of Salesforce order/case); approvals; clarification letters. For Direct Customers Only: A copy of the terms and conditions, if referenced, must be included in booking packet. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 

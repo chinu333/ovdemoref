@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AEGIS — Order Validation Platform</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <!-- ═══ HEADER ═══ -->
+    <header class="glass-header">
+        <div class="header-left">
+            <div class="logo">
+                <i class="fas fa-shield-halved"></i>
+                <span class="logo-text">AEGIS</span>
+            </div>
+            <span class="logo-subtitle">Order Validation Platform</span>
+        </div>
+        <nav class="header-nav" id="mainNav">
+            <a href="#" class="nav-link active" data-view="dashboard"><i class="fas fa-chart-line"></i> Dashboard</a>
+            <a href="#" class="nav-link" data-view="orders"><i class="fas fa-file-invoice"></i> Orders</a>
+            <a href="#" class="nav-link" data-view="validate"><i class="fas fa-clipboard-check"></i> Validate</a>
+            <a href="#" class="nav-link" data-view="analytics"><i class="fas fa-chart-bar"></i> Analytics</a>
+        </nav>
+        <div class="header-right">
+            <button class="icon-btn" id="themeToggle" title="Toggle Theme">
+                <i class="fas fa-moon" id="themeIcon"></i>
+            </button>
+            <button class="icon-btn" id="voiceBtn" title="Voice Input">
+                <i class="fas fa-microphone"></i>
+            </button>
+            <div class="user-menu" id="userMenu">
+                <div class="user-avatar" id="userAvatar">?</div>
+                <span class="user-name" id="userName">Guest</span>
+                <button class="icon-btn" id="logoutBtn" title="Logout" style="display:none;">
+                    <i class="fas fa-sign-out-alt"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ═══ LOGIN MODAL ═══ -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="glass-card modal-card login-modal">
+            <div class="login-header">
+                <i class="fas fa-shield-halved login-logo"></i>
+                <h1>AEGIS</h1>
+                <p>Order Validation Platform</p>
+            </div>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Username</label>
+                    <input type="text" id="loginUsername" placeholder="Enter username" required autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-lock"></i> Password</label>
+                    <input type="password" id="loginPassword" placeholder="Enter password" required autocomplete="current-password">
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">
+                    <i class="fas fa-sign-in-alt"></i> Sign In
+                </button>
+                <div class="login-error" id="loginError"></div>
+                <div class="login-hint">
+                    <p>Demo accounts: <code>admin/admin123</code> · <code>jthompson/pass123</code> (leadership) · <code>mwilson/pass123</code> (processor) · <code>rjones/pass123</code> (reviewer)</p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ═══ MAIN CONTENT ═══ -->
+    <main class="main-content" id="mainContent">
+
+        <!-- ── DASHBOARD VIEW ── -->
+        <section class="view active" id="dashboardView">
+            <div class="view-header">
+                <h2><i class="fas fa-chart-line"></i> Executive Dashboard</h2>
+                <div class="view-actions">
+                    <button class="btn btn-ghost" onclick="loadDashboard()"><i class="fas fa-sync-alt"></i> Refresh</button>
+                </div>
+            </div>
+
+            <!-- KPI Cards -->
+            <div class="kpi-grid">
+                <div class="glass-card kpi-card">
+                    <div class="kpi-icon blue"><i class="fas fa-file-invoice-dollar"></i></div>
+                    <div class="kpi-info">
+                        <span class="kpi-value" id="kpiTotalOrders">—</span>
+                        <span class="kpi-label">Total Orders</span>
+                    </div>
+                </div>
+                <div class="glass-card kpi-card">
+                    <div class="kpi-icon green"><i class="fas fa-check-circle"></i></div>
+                    <div class="kpi-info">
+                        <span class="kpi-value" id="kpiPassRate">—</span>
+                        <span class="kpi-label">Pass Rate</span>
+                    </div>
+                </div>
+                <div class="glass-card kpi-card">
+                    <div class="kpi-icon purple"><i class="fas fa-dollar-sign"></i></div>
+                    <div class="kpi-info">
+                        <span class="kpi-value" id="kpiRevenue">—</span>
+                        <span class="kpi-label">Booked Revenue</span>
+                    </div>
+                </div>
+                <div class="glass-card kpi-card">
+                    <div class="kpi-icon amber"><i class="fas fa-clock"></i></div>
+                    <div class="kpi-info">
+                        <span class="kpi-value" id="kpiPending">—</span>
+                        <span class="kpi-label">Pending Review</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Row -->
+            <div class="chart-grid">
+                <div class="glass-card chart-card">
+                    <h3>Order Status Distribution</h3>
+                    <canvas id="statusChart"></canvas>
+                </div>
+                <div class="glass-card chart-card">
+                    <h3>Orders by Category</h3>
+                    <canvas id="typeChart"></canvas>
+                </div>
+                <div class="glass-card chart-card">
+                    <h3>Regional Distribution</h3>
+                    <canvas id="regionChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Recent Orders -->
+            <div class="glass-card">
+                <h3><i class="fas fa-history"></i> Recent Orders</h3>
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>SO Number</th>
+                                <th>Customer</th>
+                                <th>Type</th>
+                                <th>Amount</th>
+                                <th>Score</th>
+                                <th>Status</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody id="recentOrdersBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── ORDERS VIEW ── -->
+        <section class="view" id="ordersView">
+            <div class="view-header">
+                <h2><i class="fas fa-file-invoice"></i> Order Management</h2>
+                <div class="view-actions">
+                    <button class="btn btn-primary" id="newOrderBtn"><i class="fas fa-plus"></i> New Order</button>
+                </div>
+            </div>
+            <div class="glass-card">
+                <div class="table-filters">
+                    <input type="text" class="filter-input" id="orderSearch" placeholder="Search orders...">
+                    <select class="filter-select" id="statusFilter">
+                        <option value="">All Statuses</option>
+                        <option value="Draft">Draft</option>
+                        <option value="Pending Validation">Pending</option>
+                        <option value="Validated">Validated</option>
+                        <option value="Failed">Failed</option>
+                        <option value="Booked">Booked</option>
+                        <option value="Rejected">Rejected</option>
+                    </select>
+                    <select class="filter-select" id="typeFilter">
+                        <option value="">All Types</option>
+                        <option value="Materials">Materials</option>
+                        <option value="Spares">Spares</option>
+                        <option value="Services">Services</option>
+                    </select>
+                </div>
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>SO Number</th>
+                                <th>Customer</th>
+                                <th>Type</th>
+                                <th>PO Number</th>
+                                <th>Amount</th>
+                                <th>Score</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="ordersTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── VALIDATE VIEW ── -->
+        <section class="view" id="validateView">
+            <div class="view-header">
+                <h2><i class="fas fa-clipboard-check"></i> Order Validation</h2>
+            </div>
+
+            <!-- Mode Toggle -->
+            <div class="mode-toggle">
+                <button class="mode-btn active" id="modeNewPO" onclick="setValidateMode('new')">
+                    <i class="fas fa-file-arrow-up"></i> Upload &amp; Validate PO
+                </button>
+                <button class="mode-btn" id="modeExisting" onclick="setValidateMode('existing')">
+                    <i class="fas fa-list-check"></i> Existing Order
+                </button>
+            </div>
+
+            <div class="validate-layout">
+                <!-- ══ LEFT PANEL ══ -->
+                <div class="glass-card validate-form-panel">
+
+                    <!-- ── NEW PO MODE ── -->
+                    <div id="newPoMode">
+                        <div class="upload-area" id="newPoUploadArea">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                            <h4>Upload a Purchase Order</h4>
+                            <p>Drop your PO here — AEGIS will extract data and validate it</p>
+                            <p class="upload-hint">PDF, XLSX, XLSM, CSV, DOC, DOCX &middot; Max 25 MB</p>
+                            <input type="file" id="newPoFileInput" accept=".pdf,.xlsx,.xlsm,.csv,.doc,.docx" hidden>
+                            <button class="btn btn-primary" id="newPoBrowseBtn">
+                                <i class="fas fa-folder-open"></i> Browse for PO
+                            </button>
+                        </div>
+
+                        <div id="newPoStatus" class="po-status"></div>
+
+                        <div id="newPoExtracted" class="extracted-form" style="display:none;">
+                            <div class="extracted-header">
+                                <i class="fas fa-wand-magic-sparkles"></i>
+                                <span>Extracted PO Data &mdash; Review &amp; Edit</span>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group"><label>Customer Name</label><input type="text" id="extCustomerName"></div>
+                                <div class="form-group"><label>PO Number</label><input type="text" id="extPoNumber"></div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group"><label>Order Type</label>
+                                    <select id="extOrderType"><option value="Materials">Materials</option><option value="Spares">Spares</option><option value="Services">Services</option></select>
+                                </div>
+                                <div class="form-group"><label>Currency</label>
+                                    <select id="extCurrency"><option value="USD">USD</option><option value="EUR">EUR</option><option value="JPY">JPY</option></select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group"><label>Payment Terms</label>
+                                    <select id="extPaymentTerms"><option value="Net 30">Net 30</option><option value="Net 45">Net 45</option><option value="Net 60">Net 60</option><option value="CIA">CIA</option></select>
+                                </div>
+                                <div class="form-group"><label>Total Amount</label><input type="number" id="extTotalAmount" step="0.01"></div>
+                            </div>
+                            <div class="form-group"><label>Shipping Address</label><input type="text" id="extShippingAddr"></div>
+                            <div class="form-group"><label>Billing Address</label><input type="text" id="extBillingAddr"></div>
+
+                            <div class="extracted-header" style="margin-top:14px;">
+                                <i class="fas fa-list"></i><span>Line Items</span>
+                            </div>
+                            <div class="table-wrapper">
+                                <table class="data-table compact">
+                                    <thead><tr><th>#</th><th>SKU</th><th>Description</th><th>Qty</th><th>Price</th><th>Total</th></tr></thead>
+                                    <tbody id="extLinesBody"></tbody>
+                                </table>
+                            </div>
+
+                            <div class="action-bar">
+                                <button class="btn btn-outline-accent" id="validateOnlyBtn">
+                                    <i class="fas fa-magnifying-glass-chart"></i> Validate Only
+                                </button>
+                                <button class="btn btn-success" id="createOrderOnlyBtn">
+                                    <i class="fas fa-file-circle-plus"></i> Create Order
+                                </button>
+                                <button class="btn btn-primary" id="createAndValidateBtn">
+                                    <i class="fas fa-bolt"></i> Create &amp; Validate
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ── EXISTING ORDER MODE ── -->
+                    <div id="existingOrderMode" style="display:none;">
+                        <div class="order-select-row">
+                            <select class="filter-select" id="validateOrderSelect">
+                                <option value="">Select an order to validate...</option>
+                            </select>
+                            <button class="btn btn-primary" id="runValidationBtn" disabled>
+                                <i class="fas fa-play"></i> Validate
+                            </button>
+                        </div>
+
+                        <div class="panel-tabs">
+                            <button class="tab-btn active" data-tab="orderDetail">Details</button>
+                            <button class="tab-btn" data-tab="uploadDocs">Documents</button>
+                            <button class="tab-btn" data-tab="aiChat">AI Chat</button>
+                        </div>
+
+                        <div class="tab-content active" id="orderDetailTab">
+                            <div id="orderDetailContent" class="order-detail-content">
+                                <p class="placeholder-text">Select an order above to view details.</p>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="uploadDocsTab">
+                            <div class="upload-area compact" id="uploadArea">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <p>Drop supporting documents (Quote, SOA, DAF)</p>
+                                <input type="file" id="fileInput" multiple accept=".pdf,.xlsx,.xlsm,.csv,.doc,.docx,.png,.jpg,.jpeg" hidden>
+                                <button class="btn btn-ghost btn-sm" id="browseFilesBtn"><i class="fas fa-folder-open"></i> Browse</button>
+                            </div>
+                            <select class="filter-select" id="uploadFileType" style="margin-top:8px;">
+                                <option value="Quote">Quote</option><option value="SOA">SOA</option><option value="DAF">DAF</option>
+                                <option value="ClarificationLetter">Clarification Letter</option><option value="Approval">Approval</option>
+                                <option value="PaymentReceipt">Payment Receipt</option>
+                            </select>
+                            <div id="uploadedFilesList" class="uploaded-files"></div>
+                        </div>
+
+                        <div class="tab-content" id="aiChatTab">
+                            <div class="chat-messages" id="chatMessages">
+                                <div class="chat-message bot">
+                                    <div class="chat-avatar"><i class="fas fa-shield-halved"></i></div>
+                                    <div class="chat-bubble">Hello! I'm AEGIS. Ask me about CBC checks, validation rules, or compliance.</div>
+                                </div>
+                            </div>
+                            <div class="chat-input-row">
+                                <input type="text" id="chatInput" placeholder="Ask about validation rules..." class="chat-input">
+                                <button class="btn btn-primary btn-sm" id="chatSendBtn"><i class="fas fa-paper-plane"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ══ RIGHT PANEL — VALIDATION RESULTS ══ -->
+                <div class="glass-card validate-results-panel">
+                    <h3><i class="fas fa-list-check"></i> Validation Results</h3>
+                    <div id="validationResults" class="validation-results">
+                        <p class="placeholder-text">Upload a PO or select an order, then run validation to see CBC checklist results.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── ANALYTICS VIEW ── -->
+        <section class="view" id="analyticsView">
+            <div class="view-header">
+                <h2><i class="fas fa-chart-bar"></i> Analytics</h2>
+                <div class="view-actions">
+                    <button class="btn btn-ghost" onclick="loadAnalytics()"><i class="fas fa-sync-alt"></i> Refresh</button>
+                </div>
+            </div>
+
+            <div class="analytics-grid">
+                <div class="glass-card chart-card wide">
+                    <h3>Validation Results by Category</h3>
+                    <canvas id="categoryBreakdownChart"></canvas>
+                </div>
+                <div class="glass-card chart-card">
+                    <h3>Top Validation Failures</h3>
+                    <canvas id="topFailuresChart"></canvas>
+                </div>
+                <div class="glass-card chart-card">
+                    <h3>Revenue by Order Type</h3>
+                    <canvas id="revenueTypeChart"></canvas>
+                </div>
+                <div class="glass-card">
+                    <h3><i class="fas fa-users"></i> Processor Performance</h3>
+                    <div class="table-wrapper">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Processor</th>
+                                    <th>Orders</th>
+                                    <th>Avg Score</th>
+                                    <th>Rating</th>
+                                </tr>
+                            </thead>
+                            <tbody id="processorTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ═══ ORDER DETAIL MODAL ═══ -->
+    <div class="modal-overlay" id="orderModal" style="display:none;">
+        <div class="glass-card modal-card order-modal">
+            <div class="modal-header">
+                <h2 id="modalOrderTitle">Order Details</h2>
+                <button class="icon-btn" onclick="closeOrderModal()"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body" id="modalOrderBody"></div>
+        </div>
+    </div>
+
+    <!-- ═══ NEW ORDER MODAL ═══ -->
+    <div class="modal-overlay" id="newOrderModal" style="display:none;">
+        <div class="glass-card modal-card order-modal">
+            <div class="modal-header">
+                <h2>Create New Order</h2>
+                <button class="icon-btn" onclick="document.getElementById('newOrderModal').style.display='none'"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <form id="newOrderForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Order Type</label>
+                            <select id="newOrderType" required>
+                                <option value="Materials">Materials</option>
+                                <option value="Spares">Spares</option>
+                                <option value="Services">Services</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Customer Name</label>
+                            <input type="text" id="newCustomerName" required placeholder="Enter customer name">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Customer Number</label>
+                            <input type="text" id="newCustomerNumber" placeholder="Account number">
+                        </div>
+                        <div class="form-group">
+                            <label>PO Number</label>
+                            <input type="text" id="newPoNumber" placeholder="Purchase order number">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Legal Entity</label>
+                            <select id="newLegalEntity">
+                                <option value="3D Systems, Inc.">3D Systems, Inc.</option>
+                                <option value="3D Systems GMBH">3D Systems GMBH</option>
+                                <option value="3D Systems Japan">3D Systems Japan</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Currency</label>
+                            <select id="newCurrency">
+                                <option value="USD">USD</option>
+                                <option value="EUR">EUR</option>
+                                <option value="JPY">JPY</option>
+                                <option value="GBP">GBP</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Payment Terms</label>
+                            <select id="newPaymentTerms">
+                                <option value="Net 30">Net 30</option>
+                                <option value="Net 45">Net 45</option>
+                                <option value="Net 60">Net 60</option>
+                                <option value="CIA">CIA (Cash in Advance)</option>
+                                <option value="Credit Card">Credit Card</option>
+                                <option value="20/70/10 Net 30">20/70/10 Net 30</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Incoterms</label>
+                            <select id="newIncoterms">
+                                <option value="FCA">FCA Origin</option>
+                                <option value="DDP">DDP</option>
+                                <option value="DAP">DAP</option>
+                                <option value="CIF">CIF</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Shipping Address</label>
+                        <input type="text" id="newShippingAddr" placeholder="Full shipping address">
+                    </div>
+                    <div class="form-group">
+                        <label>Billing Address</label>
+                        <input type="text" id="newBillingAddr" placeholder="Full billing address">
+                    </div>
+
+                    <h4 style="margin-top:16px;">Line Items</h4>
+                    <div id="newOrderLines">
+                        <div class="line-item-row">
+                            <input type="text" placeholder="SKU" class="line-sku">
+                            <input type="text" placeholder="Description" class="line-desc">
+                            <input type="number" placeholder="Qty" class="line-qty" value="1" min="1">
+                            <input type="number" placeholder="Unit Price" class="line-price" step="0.01">
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-ghost" id="addLineBtn"><i class="fas fa-plus"></i> Add Line</button>
+
+                    <div style="margin-top:20px; display:flex; gap:12px; justify-content:flex-end;">
+                        <button type="button" class="btn btn-ghost" onclick="document.getElementById('newOrderModal').style.display='none'">Cancel</button>
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-save"></i> Create Order</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer class="glass-footer">
+        <p>CREATED BY | CHINMOY C.</p>
+    </footer>
+
+    <script src="/static/js/theme.js"></script>
+    <script src="/static/js/app.js"></script>
+    <script src="/static/js/dashboard.js"></script>
+    <script src="/static/js/analytics.js"></script>
+</body>
+</html>

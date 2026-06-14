@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "ref": "GOM-CBC-SVC",
+    "version": "1.0",
+    "title": "Global Clean Booking Checklist — Service Contracts",
+    "release_date": "2025-01-01",
+    "applies_to": "Services",
+    "exemptions": ["Non-revenue ($0)", "Intercompany", "CPQ/Contracts", "E-Commerce", "Post-booking amendments (RMA, credit/rebills)"]
+  },
+  "categories": {
+    "preliminary": {
+      "title": "Terms and Conditions — Must Verify Prior to Order Entry",
+      "checks": [
+        {
+          "id": "V-PRE-1",
+          "name": "Legal Entity (Vendor)",
+          "description": "PO reflects the correct 3D Systems vendor entity.",
+          "rule": "Purchase order must reflect the correct vendor. A change PO is required prior to order entry for discrepancies (e.g., OM-AMS cannot process PO if vendor is 3D Systems GMBH).",
+          "validation_logic": "match_legal_entity",
+          "severity": "critical",
+          "requires_revised_po_if_fail": true
+        },
+        {
+          "id": "V-PRE-2",
+          "name": "3D Standard Ts&Cs Accepted",
+          "description": "Customer acknowledges 3DS Ts&Cs. For Resellers, check Verified then N/A for subsections.",
+          "rule": "Verified if authorized partner/reseller or customer acknowledges via clarification letter or signed agreement (VPA, Master Agreement). N/A if 3DS accepts customer terms — requires Legal, Finance review and Regional Sales VP approval.",
+          "validation_logic": "check_tsc_acceptance",
+          "severity": "high"
+        },
+        {
+          "id": "V-PRE-3",
+          "name": "Non-Standard Payment Terms",
+          "description": "Non-standard payment terms approved.",
+          "rule": "Global standard is Net 30 or CIA/Credit Card (non-printer), 20/70/10 Net 30 (printers). Remaining balance on partial terms must be Net 30. PO face terms take precedence. AR approval required for non-standard. Exceptions: preapproved terms, CIA, Credit Card, net terms prior to Net 30.",
+          "validation_logic": "check_payment_terms",
+          "severity": "high",
+          "standard_values": ["Net 30", "CIA", "Credit Card", "20/70/10 Net 30"]
+        },
+        {
+          "id": "V-PRE-4",
+          "name": "Non-Standard Incoterms",
+          "description": "Non-standard incoterms approved (tangible items only).",
+          "rule": "Global standard is FCA Origin. PO face incoterms take precedence. DAP assumed for destination. ExWorks is non-standard. Regional Sales VP approval required. Exceptions: DDP (EMEA Resellers, APAC, Allevi), CIF (LATAM), DAP (Export-Controlled).",
+          "validation_logic": "check_incoterms",
+          "severity": "high",
+          "standard_values": ["FCA"],
+          "exceptions": {
+            "DDP": ["EMEA Resellers", "APAC", "Allevi"],
+            "CIF": ["LATAM"],
+            "DAP": ["Export-Controlled Shipments"]
+          }
+        },
+        {
+          "id": "V-PRE-5",
+          "name": "Customer Acceptance",
+          "description": "Customer acceptance approved (tangible items and destination incoterms only).",
+          "rule": "Destination incoterms only. Customer Ts&Cs must be reviewed for acceptance language. Controllership review and Regional Sales VP approval required. If FCA Origin but customer requires acceptance, escalate to Global Sales Director.",
+          "validation_logic": "check_customer_acceptance",
+          "severity": "high",
+          "conditional": "incoterms != 'FCA'"
+        }
+      ]
+    },
+    "header_main": {
+      "title": "Header Details — Main Tab",
+      "checks": [
+        {
+          "id": "V-HDR-1",
+          "name": "Customer Number",
+          "description": "Customer account number matches billing address.",
+          "rule": "Associated account number must match customer's name on billing address. Verify with AR if uncertain.",
+          "validation_logic": "verify_customer_number",
+          "severity": "critical"
+        },
+        {
+          "id": "V-HDR-2",
+          "name": "Order Entry Type",
+          "description": "Correct type selected based on OM Oracle suite and item/SKU.",
+          "rule": "Select from drop-down based on OM Oracle suite and item/SKU numbers.",
+          "validation_logic": "verify_order_type",
+          "severity": "medium"
+        },
+        {
+          "id": "V-HDR-3",
+          "name": "PO Number",
+          "description": "Source document ID number captured.",
+          "rule": "Use PO Number or Reference Number. For credit card orders use 'CC' or 'Credit Card' unless PO provided.",
+          "validation_logic": "verify_po_number",
+          "severity": "critical"
+        },
+        {
+          "id": "V-HDR-4",
+          "name": "Currency",
+          "description": "Currency matches source document.",
+          "rule": "Select currency of source document (JPY, USD, EUR, etc.).",
+          "validation_logic": "match_currency",
+          "severity": "critical"
+        },
+        {
+          "id": "V-HDR-5",
+          "name": "Price List",
+          "description": "Price list determined by entity and currency.",
+          "rule": "Determined by entity and currency. JPY=CorpJP, USD=CorpUS/CorpAsia.",
+          "validation_logic": "verify_price_list",
+          "severity": "medium"
+        },
+        {
+          "id": "V-HDR-6",
+          "name": "Shipping Address",
+          "description": "Oracle entry matches source documents.",
+          "rule": "Address where 3DS ships the order. Must match all related source documents.",
+          "validation_logic": "verify_addresses",
+          "severity": "critical"
+        },
+        {
+          "id": "V-HDR-7",
+          "name": "Billing Address",
+          "description": "Oracle entry matches source documents.",
+          "rule": "Invoice mailing address. Must match all related source documents.",
+          "validation_logic": "verify_addresses",
+          "severity": "critical"
+        },
+        {
+          "id": "V-HDR-8",
+          "name": "End User Address",
+          "description": "End User address captured (tangible items and resellers only).",
+          "rule": "Final recipient address if different from Shipping. Must be in Oracle for compliance. Verify GBU/Market matches Salesforce.",
+          "validation_logic": "verify_end_user",
+          "severity": "medium"
+        }
+      ]
+    },
+    "header_additional": {
+      "title": "Header Details — Additional Header Tab",
+      "checks": [
+        {
+          "id": "V-HDR-9",
+          "name": "Invoice Dispatch Method & Details",
+          "description": "Customer invoicing preferences entered.",
+          "rule": "Method (Email, Mail, Online) and details (email address, ATTN) entered.",
+          "validation_logic": "verify_invoice_dispatch",
+          "severity": "low"
+        },
+        {
+          "id": "V-HDR-10",
+          "name": "PO Receipt & Amended Date",
+          "description": "PO receipt and amendment dates recorded.",
+          "rule": "PO Receipt Date must reflect date received. Amended Date if PO was modified.",
+          "validation_logic": "verify_po_dates",
+          "severity": "low"
+        },
+        {
+          "id": "V-HDR-11",
+          "name": "Invoicing Instructions",
+          "description": "Discount classification entered.",
+          "rule": "Classification of discount applied: Gold Tier, Bundle (DMP), VPA, Internal.",
+          "validation_logic": "verify_invoicing_instructions",
+          "severity": "low"
+        }
+      ]
+    },
+    "header_others": {
+      "title": "Header Details — Other Tab",
+      "checks": [
+        {
+          "id": "V-HDR-12",
+          "name": "Payment Terms & Prepayment",
+          "description": "Payment terms verified, prepayments received, CTA approved (printers only).",
+          "rule": "Payment terms preloaded from customer account. Prepayments required for CIA/CC. Printer orders require Credit Terms Approval (CTA) via FINCTA.",
+          "validation_logic": "check_payment_prepayment",
+          "severity": "high"
+        },
+        {
+          "id": "V-HDR-13",
+          "name": "Warehouse",
+          "description": "Correct warehouse/sub-inventory selected.",
+          "rule": "Based on OM region. Virtual-TR for virtual transactions. Verify with Warehouse Supervisor.",
+          "validation_logic": "verify_warehouse",
+          "severity": "medium"
+        },
+        {
+          "id": "V-HDR-14",
+          "name": "Shipping Method & Priority",
+          "description": "Carrier method and priority entered (tangible items only).",
+          "rule": "Customer preferred carrier. Customer Pickup when customer arranges own carrier. Omit for third-party warehouses.",
+          "validation_logic": "verify_shipping_details",
+          "severity": "medium",
+          "conditional": "has_tangible_items"
+        },
+        {
+          "id": "V-HDR-15",
+          "name": "Incoterms & Freight Terms",
+          "description": "Incoterms and freight terms for tangible items.",
+          "rule": "If collect account provided, must use FCA Origin. Otherwise customer billed for shipping. Regional Sales VP approval for non-standard.",
+          "validation_logic": "verify_incoterms_freight",
+          "severity": "high",
+          "conditional": "has_tangible_items"
+        }
+      ]
+    },
+    "line_details": {
+      "title": "Line Details — Line Level",
+      "checks": [
+        {
+          "id": "V-LIN-1",
+          "name": "Ordered Item/SKU",
+          "description": "Oracle entry matches source documents.",
+          "rule": "Exceptions require clarification email from customer or buyers (e.g., new part replacing obsolete).",
+          "validation_logic": "verify_line_items",
+          "severity": "critical"
+        },
+        {
+          "id": "V-LIN-2",
+          "name": "Quantity",
+          "description": "Quantity matches source documents.",
+          "rule": "Negative for returns. 3D Sprint License seats must match per printer (printers only).",
+          "validation_logic": "verify_quantity",
+          "severity": "critical"
+        },
+        {
+          "id": "V-LIN-3",
+          "name": "Line Type",
+          "description": "Preloaded line type verified.",
+          "rule": "Preloaded based on order type and +/- quantity. Manually adjustable (e.g., Bill Only for invoice-only items).",
+          "validation_logic": "verify_line_type",
+          "severity": "medium"
+        },
+        {
+          "id": "V-LIN-4",
+          "name": "Unit Selling Price & Discounts",
+          "description": "Price correct, all discounts approved.",
+          "sub_checks": ["Reseller Standard Discount", "Quote Obtained", "Email Discount Approval", "VPA Discount Applied", "DAF Approved", "FOC Approval"],
+          "rule": "Price must be positive. Discounts approved through Sales. Reseller discount > standard requires Director of Sales approval. Quote must be provided. VPA must be active. DAF distributed throughout order. FOC on revenue orders requires Sales approval.",
+          "validation_logic": "verify_discounts",
+          "severity": "critical",
+          "discount_threshold_pct": 25
+        },
+        {
+          "id": "V-LIN-5",
+          "name": "Shipping & Request Dates",
+          "description": "Dates verified (tangible items only).",
+          "rule": "Defaults to order entry date. Adjustable per customer delivery date.",
+          "validation_logic": "verify_dates",
+          "severity": "low",
+          "conditional": "has_tangible_items"
+        },
+        {
+          "id": "V-LIN-6",
+          "name": "Tax Code",
+          "description": "Correct tax code applied per region.",
+          "rule": "Tax codes differ between service and tangible lines. Verify with AR.",
+          "validation_logic": "verify_tax_codes",
+          "severity": "medium"
+        },
+        {
+          "id": "V-LIN-7",
+          "name": "Fulfillment Sets",
+          "description": "Fulfillment sets configured correctly.",
+          "rule": "Freight line and highest-dollar shippable line in one set. IPC empty and return lines in one set.",
+          "validation_logic": "verify_fulfillment_sets",
+          "severity": "medium"
+        }
+      ]
+    },
+    "service_contract_lines": {
+      "title": "Service Contract Lines (Warranty/Maintenance)",
+      "checks": [
+        {
+          "id": "V-SVC-1",
+          "name": "Accounting Rule",
+          "description": "Revenue recognition schedule verified.",
+          "rule": "Indicates when revenue can be recognized (e.g., Immediate, 3D 12-Month, 3D 24-Month). Preloaded based on item/SKU.",
+          "validation_logic": "verify_accounting_rule",
+          "severity": "critical"
+        },
+        {
+          "id": "V-SVC-2",
+          "name": "Service Start Date",
+          "description": "Start date matches installation date in Salesforce.",
+          "rule": "Must reflect date of installation as specified in Salesforce.",
+          "validation_logic": "verify_service_dates",
+          "severity": "critical"
+        },
+        {
+          "id": "V-SVC-3",
+          "name": "Service End Date",
+          "description": "End date matches expiration/termination date in Salesforce.",
+          "rule": "Must reflect expiration or termination date as specified in Salesforce.",
+          "validation_logic": "verify_service_dates",
+          "severity": "critical"
+        },
+        {
+          "id": "V-SVC-4",
+          "name": "Service Duration",
+          "description": "Duration number correct for warranty selected.",
+          "rule": "Correct number of days, months, or years (e.g., 1-year warranty = duration '1').",
+          "validation_logic": "verify_service_duration",
+          "severity": "high"
+        },
+        {
+          "id": "V-SVC-5",
+          "name": "Service Period",
+          "description": "Period unit correct for warranty selected.",
+          "rule": "Correct period unit: Days, Months, or Years (e.g., 1-year warranty = period 'Year').",
+          "validation_logic": "verify_service_period",
+          "severity": "high"
+        }
+      ]
+    },
+    "subtotal": {
+      "title": "PO Total Verification",
+      "checks": [
+        {
+          "id": "V-SUB-1",
+          "name": "Subtotal Match",
+          "description": "Subtotal for entered line items matches (excludes tax/VAT and freight).",
+          "rule": "Oracle subtotal must match source documents. For split orders, combined entries must match source subtotal.",
+          "validation_logic": "verify_subtotal",
+          "severity": "critical"
+        }
+      ]
+    },
+    "additional_approvals": {
+      "title": "Additional Approvals (Software Only)",
+      "checks": [
+        {
+          "id": "V-ADD-1",
+          "name": "Waived Lapse Fee",
+          "description": "Waived lapse fee approval received prior to booking.",
+          "rule": "Documented approval required.",
+          "validation_logic": "verify_software_approval",
+          "severity": "high",
+          "conditional": "has_software_items"
+        },
+        {
+          "id": "V-ADD-2",
+          "name": "Software License Recipient",
+          "description": "Correct license recipient email provided.",
+          "rule": "Ensure correct email address for license recipient.",
+          "validation_logic": "verify_license_recipient",
+          "severity": "medium",
+          "conditional": "has_software_items"
+        }
+      ]
+    },
+    "booking_packet": {
+      "title": "Booking Packet",
+      "checks": [
+        {
+          "id": "V-BKP-1",
+          "name": "Booking Packet Complete",
+          "description": "All required documents included.",
+          "required_documents": ["Sales Order Acknowledgement (SOA)", "PO/Email/Quote/Salesforce order", "Approvals", "Clarification Letters", "Terms & Conditions (direct customers)"],
+          "rule": "SOA, source document, approvals, clarification letters required. Direct customers must include Ts&Cs copy if referenced.",
+          "validation_logic": "verify_booking_packet",
+          "severity": "high"
+        }
+      ]
+    }
+  }
+}
